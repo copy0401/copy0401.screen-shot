@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "copy0401.screen-shot",
+  "name": "Screenshot",
+  "version": "1.0.0",
+  "author": "copy0401",
+  "description": "Take a screenshot",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "ScreenShot.qml"
+  },
+  "barWidget": {
+    "displayName": "Screenshot",
+    "description": "Take a screenshot",
+    "category": "Status",
+    "allowMultiple": true,
+    "schema": []
+  }
+}
