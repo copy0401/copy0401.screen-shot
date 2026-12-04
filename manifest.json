@@ -4,7 +4,7 @@
   "name": "Screenshot",
   "version": "1.0.0",
   "author": "copy0401",
-  "description": "Take a screenshot",
+  "description": "Omarchy shell bar-widget plugin: screenshot button; click runs omarchy-capture-screenshot",
   "kinds": [
     "bar-widget"
   ],
@@ -13,7 +13,7 @@
   },
   "barWidget": {
     "displayName": "Screenshot",
-    "description": "Take a screenshot",
+    "description": "Omarchy shell bar-widget plugin: screenshot button; click runs omarchy-capture-screenshot",
     "category": "Status",
     "allowMultiple": true,
     "schema": []
